@@ -1,0 +1,2 @@
+# Ethiopian-Translator
+Translator
